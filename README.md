@@ -33,7 +33,7 @@ The goal of this challenge is to build strong fundamentals and gain hands-on exp
 
 ---
 
-## 📅 90 Days Progress
+## 📅 what i did in 10 days of my DevOps challenge 
 
 | Day | Topic |
 |----|------|
