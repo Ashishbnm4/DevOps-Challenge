@@ -1,8 +1,8 @@
-# 🚀 DevOps 90 Days Challenge
+# 🚀 DevOps Challenge
 
 Hi, I'm **Ashish Mishra** 👋❤️
 
-This repository documents my **90 Days of DevOps Journey**, where I will consistently learn and practice DevOps tools, cloud technologies, and automation.
+This repository documents my **DevOps Journey**, where I will consistently learn and practice DevOps tools, cloud technologies, and automation.
 
 The goal of this challenge is to build strong fundamentals and gain hands-on experience with real DevOps tools.
 
